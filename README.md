@@ -1,1 +1,1 @@
-# BLMM
+# Bayesian Linear Mixed Model (BLMM)
